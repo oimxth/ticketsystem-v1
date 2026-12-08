@@ -97,11 +97,6 @@ Ative no **Discord Developer Portal**:
 - `Server Members Intent`
 - `Message Content Intent`
 
-> [!IMPORTANT]
-> Nunca publique seu `.env` ou `DISCORD_TOKEN` no GitHub.
-
----
-
 <div align="center">
 
 Desenvolvido com **Node.js + discord.js**
